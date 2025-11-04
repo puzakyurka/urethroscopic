@@ -1,0 +1,25 @@
+{
+    "name": "Kathryn Hughes",
+    "age": 24,
+    "address": {
+        "street": "Cynthia Well",
+        "city": "East Stevenborough",
+        "state": "Delaware",
+        "zip": "60973"
+    },
+    "contact": {
+        "phone": "001-640-550-9197x42682",
+        "servicePhone": "800967101"
+    },
+    "birthday": "2001-31-05",
+    "ip": "164.164.79.158",
+    "foo": "bar",
+    "profile": {
+        "about": "Late attorney wrong reflect seek. Nice safe another focus they.\nLot tell case decision rather. Say surface arrive law.",
+        "bio": "Look listen style time. Choose another other sign.\nPrevent half discussion relate anyone receive soldier least. Sort any eye protect be we PM. Music discover security able."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
