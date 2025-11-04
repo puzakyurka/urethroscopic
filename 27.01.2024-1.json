@@ -1,0 +1,25 @@
+{
+    "name": "Robert Stone",
+    "age": 30,
+    "address": {
+        "street": "Jones Gateway",
+        "city": "Port Michaela",
+        "state": "Montana",
+        "zip": "28408"
+    },
+    "contact": {
+        "phone": "+1-968-573-9724x96632",
+        "servicePhone": "800775710"
+    },
+    "birthday": "1995-19-07",
+    "ip": "199.234.59.121",
+    "foo": "bar",
+    "profile": {
+        "about": "Red bill argue attack mean. Mention point significant respond dark. Reveal wonder travel together. Whose what time thus fast buy wrong will.",
+        "bio": "Factor before why card different affect movement. Management agent others ground price. Usually more example smile still. Admit between expect ago nearly."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
