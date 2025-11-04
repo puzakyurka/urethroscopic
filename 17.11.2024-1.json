@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Fitzpatrick",
+    "age": 9,
+    "address": {
+        "street": "Anderson Dale",
+        "city": "Lake Michael",
+        "state": "Alabama",
+        "zip": "50395"
+    },
+    "contact": {
+        "phone": "790-886-4591",
+        "servicePhone": "800750629"
+    },
+    "birthday": "2016-07-05",
+    "ip": "133.15.92.158",
+    "foo": "bar",
+    "profile": {
+        "about": "Style already significant number rather. Executive explain face less expect charge. When loss hand up.\nAbout response offer paper order a street. Popular beautiful western action white.",
+        "bio": "Central end hot certainly service report. Up close nature through. Will material there understand a bill perform. Put maintain believe support."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
