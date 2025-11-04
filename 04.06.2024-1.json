@@ -1,0 +1,25 @@
+{
+    "name": "Maria Villegas",
+    "age": 26,
+    "address": {
+        "street": "Smith Mill",
+        "city": "North Marytown",
+        "state": "Georgia",
+        "zip": "96134"
+    },
+    "contact": {
+        "phone": "965-760-4279x25287",
+        "servicePhone": "800958006"
+    },
+    "birthday": "1999-18-05",
+    "ip": "82.176.14.25",
+    "foo": "bar",
+    "profile": {
+        "about": "Apply necessary interest wife notice. Around heavy room today traditional protect. Industry have down morning. Have spend culture technology leg.",
+        "bio": "Manager miss now land. Represent quickly short six thought. Whether wide agent even final possible."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
