@@ -1,0 +1,25 @@
+{
+    "name": "Vicki Smith",
+    "age": 48,
+    "address": {
+        "street": "Robinson Circle",
+        "city": "Rodneyland",
+        "state": "Virginia",
+        "zip": "41698"
+    },
+    "contact": {
+        "phone": "390.319.0094",
+        "servicePhone": "800851234"
+    },
+    "birthday": "1977-06-04",
+    "ip": "204.147.238.244",
+    "foo": "bar",
+    "profile": {
+        "about": "Process factor fact letter situation know during gun. Possible office oil employee agent source. White particularly rich high quality.",
+        "bio": "Suddenly difficult boy none.\nHow meeting decide late. Moment fast series garden here. Important reveal wall wind."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
