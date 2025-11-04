@@ -1,0 +1,25 @@
+{
+    "name": "Vanessa Castro",
+    "age": 7,
+    "address": {
+        "street": "David Wells",
+        "city": "West Jaystad",
+        "state": "Tennessee",
+        "zip": "13760"
+    },
+    "contact": {
+        "phone": "001-343-770-0049x316",
+        "servicePhone": "800187532"
+    },
+    "birthday": "2018-29-06",
+    "ip": "191.163.234.222",
+    "foo": "bar",
+    "profile": {
+        "about": "Decide good impact simply. Medical music forward ground rather type activity. Like provide rather on claim me worry.",
+        "bio": "Require brother range enjoy hundred personal. Water task example economy discover."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
