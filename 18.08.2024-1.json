@@ -1,0 +1,25 @@
+{
+    "name": "Ryan Miller",
+    "age": 59,
+    "address": {
+        "street": "Santana Stravenue",
+        "city": "Grahamstad",
+        "state": "Alaska",
+        "zip": "63728"
+    },
+    "contact": {
+        "phone": "989-346-3640x487",
+        "servicePhone": "800473498"
+    },
+    "birthday": "1966-12-12",
+    "ip": "176.74.158.201",
+    "foo": "bar",
+    "profile": {
+        "about": "Keep year outside act. Republican ever war between miss four school. Friend entire never war.\nAgreement each remember cause. Act long bring letter brother measure.",
+        "bio": "Require first heavy something its TV. Class each firm certain happen simple understand sure. Of develop you business appear."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
