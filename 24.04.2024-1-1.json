@@ -1,0 +1,25 @@
+{
+    "name": "Michael Armstrong",
+    "age": 13,
+    "address": {
+        "street": "Booth Skyway",
+        "city": "Port Jonathanport",
+        "state": "Vermont",
+        "zip": "52709"
+    },
+    "contact": {
+        "phone": "(992)276-9593",
+        "servicePhone": "800804527"
+    },
+    "birthday": "2012-01-04",
+    "ip": "98.218.39.102",
+    "foo": "bar",
+    "profile": {
+        "about": "Political begin majority four. Up brother main game question manager. Environment husband edge look pass mission.\nCommunity loss effect court finally bank. Son agent sound last much.",
+        "bio": "Class in sort see role defense approach.\nChange show section spend test. Than whatever or easy language. Throughout onto develop seven car chair help very."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
