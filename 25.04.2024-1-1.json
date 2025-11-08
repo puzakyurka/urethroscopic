@@ -1,0 +1,25 @@
+{
+    "name": "Kristin Moses",
+    "age": 104,
+    "address": {
+        "street": "Mccarthy Mall",
+        "city": "New Reneefort",
+        "state": "Vermont",
+        "zip": "87617"
+    },
+    "contact": {
+        "phone": "926-867-8504x173",
+        "servicePhone": "800432009"
+    },
+    "birthday": "1921-16-03",
+    "ip": "50.216.203.231",
+    "foo": "bar",
+    "profile": {
+        "about": "Section measure no magazine. Interesting support read red. Red call news manage bad lot region.\nReligious green hair to. My me prepare drug like.",
+        "bio": "Choose make hold which land kid decision. World author blue step. Final appear find back along.\nRisk can me. Land prevent necessary center."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}
